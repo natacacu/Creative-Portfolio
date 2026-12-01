@@ -1,0 +1,1339 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nur Atiqah Natasya Binti Abd Samad | Journalism, Broadcast & Media Portfolio</title>
+  <meta name="description" content="Interactive editorial portfolio and quantitative communication research showcase of Nur Atiqah Natasya Binti Abd Samad, final-year Mass Communication (Journalism) student at UiTM Shah Alam." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            newsprint: '#FAF9F6',
+            ink: '#111111',
+            hairline: '#E2E0D8',
+            crimson: '#A62626',
+            crimsonDark: '#871E1E',
+            navySlate: '#1D3557',
+            darkBg: '#121211',
+            darkCard: '#1A1A18',
+            darkBorder: '#2C2C28',
+            darkText: '#F3F2EE'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Editorial & Newsroom Custom Styling */
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAF9F6;
+      color: #111111;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    html.dark body {
+      background-color: #121211;
+      color: #F3F2EE;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-meta {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Double-rule newsprint divider */
+    .news-rule-double {
+      border-top: 2px solid currentColor;
+      border-bottom: 1px solid currentColor;
+      height: 5px;
+    }
+
+    /* Portfolio card transitions */
+    .work-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .work-card.hidden-card {
+      display: none;
+    }
+
+    .work-card.fade-in {
+      animation: cardFadeIn 0.35s ease forwards;
+    }
+
+    @keyframes cardFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Research variable active state */
+    .var-node {
+      transition: all 0.2s ease;
+    }
+
+    .var-node.active-node {
+      border-color: #A62626 !important;
+      box-shadow: 0 6px 20px -4px rgba(166, 38, 38, 0.18);
+    }
+
+    html.dark .var-node.active-node {
+      border-color: #E05A5A !important;
+      box-shadow: 0 6px 20px -4px rgba(224, 90, 90, 0.22);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C7C4B8;
+      border-radius: 9999px;
+    }
+    html.dark ::-webkit-scrollbar-thumb {
+      background: #3A3A35;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson selection:text-white overflow-x-hidden">
+
+  <!-- Toast Notification for Clipboard Actions -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="bg-ink dark:bg-white text-white dark:text-ink px-4 py-3 rounded-lg shadow-xl border border-hairline dark:border-darkBorder flex items-center gap-2.5 text-sm font-medium">
+      <span class="inline-block w-2 h-2 rounded-full bg-crimson"></span>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Top Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-newsprint/95 dark:bg-darkBg/95 backdrop-blur-md border-b border-hairline dark:border-darkBorder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand Monogram -->
+        <a href="#top" class="flex items-center gap-2.5 group shrink-0" aria-label="Nur Atiqah Natasya Home">
+          <span class="w-9 h-9 rounded-lg border border-ink dark:border-darkText flex items-center justify-center font-editorial font-bold text-sm tracking-wider group-hover:bg-crimson group-hover:border-crimson group-hover:text-white transition-colors">
+            N.A.N.
+          </span>
+          <div class="hidden sm:block">
+            <p class="font-meta text-[10px] uppercase tracking-widest text-neutral-500 dark:text-neutral-400">Editorial Dossier</p>
+            <p class="font-editorial text-sm font-semibold leading-tight">UiTM MassComm '26</p>
+          </div>
+        </a>
+
+        <!-- Desktop Section Jump Links -->
+        <nav class="hidden lg:flex items-center gap-5 text-xs font-medium tracking-wide uppercase" aria-label="Primary Navigation">
+          <a href="#portfolio" data-filter-jump="Editorial & Print" class="nav-jump text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Editorial</a>
+          <a href="#portfolio" data-filter-jump="Broadcast & MoJo" class="nav-jump text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Broadcast</a>
+          <a href="#portfolio" data-filter-jump="Graphic & Web Design" class="nav-jump text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Design</a>
+          <a href="#portfolio" data-filter-jump="Digital Campaigns" class="nav-jump text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Campaigns</a>
+          <a href="#research-lab" class="text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Research</a>
+          <a href="#leadership" class="text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Leadership</a>
+          <a href="#credentials" class="text-neutral-700 dark:text-neutral-300 hover:text-crimson dark:hover:text-red-400 transition-colors">Credentials</a>
+        </nav>
+
+        <!-- Actions: Theme Toggle & Copy Email -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle Light or Dark Mode"
+            class="p-2.5 rounded-lg border border-hairline dark:border-darkBorder bg-white dark:bg-darkCard hover:border-ink dark:hover:border-neutral-500 transition-colors text-ink dark:text-darkText"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5"></circle>
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            onclick="copyText('nasyasamadd@gmail.com', 'Email copied: nasyasamadd@gmail.com')"
+            class="px-3.5 py-2 rounded-lg bg-crimson hover:bg-crimsonDark text-white text-xs sm:text-sm font-medium transition-colors flex items-center gap-2 shadow-sm"
+          >
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Quick Scroll Links -->
+      <div class="flex lg:hidden items-center gap-4 overflow-x-auto py-2 border-t border-hairline/70 dark:border-darkBorder/70 text-[11px] font-meta uppercase tracking-wider whitespace-nowrap">
+        <a href="#portfolio" data-filter-jump="Editorial & Print" class="nav-jump hover:text-crimson">Editorial</a>
+        <a href="#portfolio" data-filter-jump="Broadcast & MoJo" class="nav-jump hover:text-crimson">Broadcast</a>
+        <a href="#portfolio" data-filter-jump="Graphic & Web Design" class="nav-jump hover:text-crimson">Design</a>
+        <a href="#portfolio" data-filter-jump="Digital Campaigns" class="nav-jump hover:text-crimson">Campaigns</a>
+        <a href="#research-lab" class="hover:text-crimson">Research</a>
+        <a href="#leadership" class="hover:text-crimson">Leadership</a>
+        <a href="#credentials" class="hover:text-crimson">Credentials</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MASTHEAD HERO SECTION -->
+  <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 pb-20">
+    <section aria-labelledby="masthead-title" class="pb-10">
+      <!-- Top Edition Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 text-[11px] font-meta uppercase tracking-widest text-neutral-600 dark:text-neutral-400">
+        <span>PORTFOLIO &amp; RESEARCH ARCHIVE • SHAH ALAM &amp; PAPAR</span>
+        <span class="text-crimson dark:text-red-400 font-semibold">INTERNSHIP CANDIDATE • MASS COMMUNICATION (JOURNALISM)</span>
+      </div>
+
+      <div class="news-rule-double text-ink dark:text-darkText mb-8"></div>
+
+      <!-- Masthead Main Content -->
+      <div class="max-w-4xl">
+        <p class="font-meta text-xs sm:text-sm uppercase tracking-[0.2em] text-crimson dark:text-red-400 font-semibold mb-3">
+          JOURNALISM • BROADCAST • VISUAL DESIGN • LIVE EVENTS
+        </p>
+        <h1 id="masthead-title" class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] mb-6">
+          Nur Atiqah Natasya Binti Abd Samad
+        </h1>
+        <p class="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed mb-7">
+          Final-year Bachelor of Mass Communication (Hons.) in Journalism student at Universiti Teknologi MARA (UiTM) with a <strong class="font-semibold text-ink dark:text-white">3.63 CGPA</strong> and <strong class="font-semibold text-ink dark:text-white">three consecutive Dean's List awards</strong>. Multi-platform storyteller experienced in published feature writing, from-scratch magazine layout design, live studio news anchoring, quantitative communication research, and high-profile event production—from <em>Anugerah Carta IKIM FM</em> artist liaison to <em>SUKMA 2026 MuayThai</em> national press operations.
+        </p>
+
+        <!-- Contact & Location Strip -->
+        <div class="flex flex-wrap items-center gap-y-2 gap-x-4 text-xs sm:text-sm font-meta text-neutral-700 dark:text-neutral-300 bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl px-4 py-3 mb-8">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-crimson shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Kg Buang Sayang 1, Papar, Sabah &amp; Shah Alam, Selangor
+          </span>
+          <span class="hidden sm:inline text-neutral-400">|</span>
+          <button type="button" onclick="copyText('016-801 0435', 'Phone number copied: 016-801 0435')" class="inline-flex items-center gap-1.5 hover:text-crimson dark:hover:text-red-400 transition-colors">
+            <svg class="w-4 h-4 text-crimson shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            016-801 0435
+          </button>
+          <span class="hidden sm:inline text-neutral-400">|</span>
+          <button type="button" onclick="copyText('nasyasamadd@gmail.com', 'Email copied: nasyasamadd@gmail.com')" class="inline-flex items-center gap-1.5 hover:text-crimson dark:hover:text-red-400 transition-colors underline decoration-hairline underline-offset-4">
+            <svg class="w-4 h-4 text-crimson shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            nasyasamadd@gmail.com
+          </button>
+        </div>
+      </div>
+
+      <!-- 5-Card Key Metrics Bar -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+        <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-4 sm:p-5">
+          <p class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-1">Academic Standing</p>
+          <p class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-white">3.63 CGPA</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-1">Semester 4 Academic Standing</p>
+        </div>
+
+        <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-4 sm:p-5">
+          <p class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-1">Honors Roll</p>
+          <p class="font-editorial text-2xl sm:text-3xl font-bold text-crimson dark:text-red-400">3x Dean's List</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-1">Anugerah Dekan, Sem 1–3</p>
+        </div>
+
+        <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-4 sm:p-5">
+          <p class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-1">National Recognition</p>
+          <p class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-white">Top 25 Winner</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-1">The StarROAR Junior Reporter</p>
+        </div>
+
+        <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-4 sm:p-5">
+          <p class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-1">Research Excellence</p>
+          <p class="font-editorial text-2xl sm:text-3xl font-bold text-navySlate dark:text-blue-300">Grade A (4.00)</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-1">COM569 Quantitative Research</p>
+        </div>
+
+        <div class="col-span-2 sm:col-span-1 bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-4 sm:p-5">
+          <p class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-1">Published Archive</p>
+          <p class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-white">10+ Live Works</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-1">Articles, Broadcasts, Designs &amp; Site</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 & 3: INTERACTIVE PORTFOLIO SHOWCASE -->
+    <section id="portfolio" aria-labelledby="portfolio-heading" class="py-12 border-t border-hairline dark:border-darkBorder">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="font-meta text-xs uppercase tracking-widest text-crimson dark:text-red-400 font-semibold mb-1.5">01 / SELECTED ARCHIVE</p>
+          <h2 id="portfolio-heading" class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight">Editorial, Broadcast &amp; Visual Works</h2>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter portfolio works">
+          <button type="button" data-filter="All Works" class="filter-btn active-filter px-3.5 py-2 rounded-lg text-xs font-meta uppercase tracking-wider border border-ink dark:border-white bg-ink dark:bg-white text-white dark:text-ink transition-colors">
+            All Works (13)
+          </button>
+          <button type="button" data-filter="Editorial & Print" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-meta uppercase tracking-wider border border-hairline dark:border-darkBorder bg-white dark:bg-darkCard text-neutral-700 dark:text-neutral-300 hover:border-ink dark:hover:border-neutral-400 transition-colors">
+            Editorial &amp; Print
+          </button>
+          <button type="button" data-filter="Broadcast & MoJo" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-meta uppercase tracking-wider border border-hairline dark:border-darkBorder bg-white dark:bg-darkCard text-neutral-700 dark:text-neutral-300 hover:border-ink dark:hover:border-neutral-400 transition-colors">
+            Broadcast &amp; MoJo
+          </button>
+          <button type="button" data-filter="Graphic & Web Design" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-meta uppercase tracking-wider border border-hairline dark:border-darkBorder bg-white dark:bg-darkCard text-neutral-700 dark:text-neutral-300 hover:border-ink dark:hover:border-neutral-400 transition-colors">
+            Graphic &amp; Web Design
+          </button>
+          <button type="button" data-filter="Digital Campaigns" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-meta uppercase tracking-wider border border-hairline dark:border-darkBorder bg-white dark:bg-darkCard text-neutral-700 dark:text-neutral-300 hover:border-ink dark:hover:border-neutral-400 transition-colors">
+            Digital Campaigns
+          </button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1: Sasaran Magazine -->
+        <article data-category="Editorial & Print" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-crimson/10 text-crimson dark:text-red-400 font-semibold">Editorial &amp; Print</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2025 • Sem 3</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Sasaran Magazine — Contributing Writer &amp; Layout Designer
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-4">
+              Wrote and published <strong>3 feature articles</strong> for UiTM's flagship faculty publication and designed <strong>9 complete editorial pages from scratch</strong> across all published spreads (<strong>Pages 53–54, 69–71, and 127–130</strong>).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder flex flex-wrap items-center gap-2 font-meta text-[11px] text-neutral-600 dark:text-neutral-400">
+            <span class="px-2 py-0.5 rounded border border-hairline dark:border-darkBorder">3 Feature Articles</span>
+            <span class="px-2 py-0.5 rounded border border-hairline dark:border-darkBorder">9 Spreads Designed</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Shah Alam Times -->
+        <article data-category="Editorial & Print" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-crimson/10 text-crimson dark:text-red-400 font-semibold">Editorial &amp; Print</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2026 • Sem 4</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Shah Alam Times — Published Editorial Articles
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Researched, wrote, and published two editorial journalism articles for <em>Shah Alam Times</em>, reporting on contemporary community and public-interest issues.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder flex flex-wrap gap-2.5">
+            <a href="https://share.google/doptdMPyueNGfZ9ze" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink dark:bg-white text-white dark:text-ink hover:bg-crimson dark:hover:bg-red-400 dark:hover:text-white text-xs font-meta font-medium transition-colors">
+              Read Article 1 ↗
+            </a>
+            <a href="https://share.google/dz9kGCQ02vNLToCOi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              Read Article 2 ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: The StarROAR -->
+        <article data-category="Editorial & Print" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-crimson/10 text-crimson dark:text-red-400 font-semibold">Editorial &amp; Print</span>
+              <span class="font-meta text-xs text-crimson dark:text-red-400 font-semibold">National Award</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              The StarROAR Junior Reporter Contest — Top 25 National Winner
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-4">
+              Recognized among the <strong>Top 25 winners nationwide</strong> in <em>The StarROAR Junior Reporter Contest</em> for youth-focused reporting and editorial storytelling.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder font-meta text-[11px] text-neutral-600 dark:text-neutral-400">
+            <span>The Star Media Group • National Youth Journalism</span>
+          </div>
+        </article>
+
+        <!-- Card 4: B.T News Live Studio Broadcast -->
+        <article data-category="Broadcast & MoJo" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-navySlate/10 dark:bg-blue-400/15 text-navySlate dark:text-blue-300 font-semibold">Broadcast &amp; MoJo</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2025 • Sem 2</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              B.T News — Live Studio Broadcast News Anchor
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Anchored a live studio broadcast news segment, managing script pacing, teleprompter delivery, vocal authority, and live production cues.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://www.youtube.com/live/IlCPVKXO_pE?si=EozR6ZI1Sx6r0BE_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-crimson hover:bg-crimsonDark text-white text-xs font-meta font-medium transition-colors">
+              Watch Live Broadcast ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 5: On-Camera Interview & Feature Documentary -->
+        <article data-category="Broadcast & MoJo" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-navySlate/10 dark:bg-blue-400/15 text-navySlate dark:text-blue-300 font-semibold">Broadcast &amp; MoJo</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2025 • Sem 3</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              On-Camera Interview &amp; Feature Documentary — YouTube Production
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Conducted on-camera field interviews and produced a narrative feature video published on YouTube, integrating human-interest storytelling and field audio.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://youtu.be/d1I97N-C5JE?si=Aw2aSo1YQFedRQtw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink dark:bg-white text-white dark:text-ink hover:bg-crimson dark:hover:bg-red-400 dark:hover:text-white text-xs font-meta font-medium transition-colors">
+              Watch Feature Video ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 6: Mobile Journalism (MoJo) -->
+        <article data-category="Broadcast & MoJo" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-navySlate/10 dark:bg-blue-400/15 text-navySlate dark:text-blue-300 font-semibold">Broadcast &amp; MoJo</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2025 • Sem 3</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Mobile Journalism (MoJo) &amp; On-Location Stand-Uppers
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-4">
+              Produced end-to-end smartphone journalism packages, executing field filming, live on-location stand-upper reports, and rapid mobile editing for Digital Journalism coursework.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder flex flex-wrap gap-2 font-meta text-[11px] text-neutral-600 dark:text-neutral-400">
+            <span class="px-2 py-0.5 rounded border border-hairline dark:border-darkBorder">Field Stand-Uppers</span>
+            <span class="px-2 py-0.5 rounded border border-hairline dark:border-darkBorder">Mobile Video Editing</span>
+          </div>
+        </article>
+
+        <!-- Card 7: Environment Meow Website -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2026 • Sem 4</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Environment and Science Reporting Website (Environment Meow)
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Built and structured an environmental and science reporting website on Google Sites translating ecological topics for digital readers.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://sites.google.com/student.uitm.edu.my/environmentmeow?usp=sharing&pli=1&authuser=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink dark:bg-white text-white dark:text-ink hover:bg-crimson dark:hover:bg-red-400 dark:hover:text-white text-xs font-meta font-medium transition-colors">
+              Visit Live Website ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 8: Klik Bijak Billboard & Poster -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2024 • Sem 1</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Klik Bijak Public Awareness Billboard &amp; Poster
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Conceptualized and designed an outdoor public awareness billboard and accompanying poster from scratch for Graphic &amp; Creative Design.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://canva.link/wh5re86xyhkhqnl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              View Billboard Design ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 9: Interactive Science & Environment Poster -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2026 • Sem 4</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Interactive Science &amp; Environment Poster
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Designed an interactive digital poster translating environmental reporting concepts into accessible, structured visual storytelling.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://canva.link/zdp5rgegq7rw019" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              View Interactive Poster ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 10: BNPL Consumer Awareness Poster -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2026 • Sem 4</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              Buy Now, Pay Later (BNPL) Consumer Awareness Poster
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Consumer finance infographic created for <em>Shah Alam Times</em> editorial coverage, breaking down digital credit risks for young consumers.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://canva.link/yj22vcob1cgu1nm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              View BNPL Poster ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 11: FYP e-Colloquium Panelists Poster -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2026 • Sem 5</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              FYP e-Colloquium Panelists Poster
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Official speaker and panelist lineup promotional poster designed for the Final Year Project e-Colloquium.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://canva.link/5m720lqosw4pbrq" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              View Panelist Poster ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 12: FYP Event Committee (AJK) Poster -->
+        <article data-category="Graphic & Web Design" class="work-card bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-emerald-800/10 dark:bg-emerald-400/15 text-emerald-900 dark:text-emerald-300 font-semibold">Graphic &amp; Web Design</span>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">Academic Project</span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold leading-snug mb-3">
+              FYP Event Committee (AJK) Poster
+            </h3>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-5">
+              Promotional visual asset produced for the Final Year Project event committee, aligning committee branding and event communications.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-hairline dark:border-darkBorder">
+            <a href="https://canva.link/bb5adsy2al6s4ry" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-ink dark:border-neutral-400 hover:border-crimson hover:text-crimson dark:hover:border-red-400 dark:hover:text-red-400 text-xs font-meta font-medium transition-colors">
+              View AJK Poster ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 13: 6 Campus & Inter-Campus Digital Content Campaigns (Full Width on LG) -->
+        <article data-category="Digital Campaigns" class="work-card md:col-span-2 lg:col-span-3 bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-amber-700/10 dark:bg-amber-400/15 text-amber-900 dark:text-amber-300 font-semibold">Digital Campaigns</span>
+            <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2025 – 2026 • Sem 2 – Sem 3</span>
+          </div>
+          <h3 class="font-editorial text-2xl font-bold leading-snug mb-2">
+            6 Campus &amp; Inter-Campus Digital Content Campaigns
+          </h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 mb-6 max-w-3xl">
+            Multi-campaign social media storytelling, publicity graphics, and audience engagement content produced across faculty bureaus and inter-campus leadership programs.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm">Commlympic</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-ink/5 dark:bg-white/10">Sem 3 2025</span>
+              </div>
+              <p class="text-xs text-neutral-600 dark:text-neutral-400">Produced <strong>3 content pieces</strong> driving faculty sports tournament hype and participant engagement.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm">Pengundian JPF</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-ink/5 dark:bg-white/10">Sem 3 2025</span>
+              </div>
+              <p class="text-xs text-neutral-600 dark:text-neutral-400">Produced <strong>2 content pieces</strong> supporting student representative election awareness and voter participation.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm">MassComm Excellence Award</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-ink/5 dark:bg-white/10">Sem 3 2025</span>
+              </div>
+              <p class="text-xs text-neutral-600 dark:text-neutral-400">Created promotional and celebratory digital media content spotlighting faculty award recipients.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm">SIDAH (Exco Multimedia)</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-ink/5 dark:bg-white/10">Sem 3 2026</span>
+              </div>
+              <p class="text-xs text-neutral-600 dark:text-neutral-400">Produced official campaign visuals and social publicity under SMFKPM Exco Multimedia.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm">1 Week 1 Sharing</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-ink/5 dark:bg-white/10">Sem 2 2025</span>
+              </div>
+              <p class="text-xs text-neutral-600 dark:text-neutral-400">Developed bite-sized educational social media content for peer knowledge sharing across the faculty.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-crimson/5 dark:bg-crimson/10 border border-crimson/30">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h4 class="font-semibold text-sm text-crimson dark:text-red-400">Commecon Team Building</h4>
+                <span class="font-meta text-[10px] px-2 py-0.5 rounded bg-crimson text-white font-semibold">Best Group Winner</span>
+              </div>
+              <p class="text-xs text-neutral-700 dark:text-neutral-300">UiTM Melaka Kampus Alor Gajah, under SMFKPM (Sem 2 2025) — created campaign content and won <strong>Best Group Winner</strong>.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THE RESEARCH LAB & ACADEMIC DEBATE -->
+    <section id="research-lab" aria-labelledby="research-heading" class="py-12 border-t border-hairline dark:border-darkBorder">
+      <div class="mb-8">
+        <div class="flex flex-wrap items-center gap-3 mb-2">
+          <span class="font-meta text-xs uppercase tracking-widest text-crimson dark:text-red-400 font-semibold">02 / THE RESEARCH LAB</span>
+          <span class="font-meta text-xs px-2.5 py-0.5 rounded bg-navySlate text-white font-medium">COM569 • GRADE A (4.00)</span>
+        </div>
+        <h2 id="research-heading" class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+          Quantitative Communication Research &amp; Public Speaking
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 max-w-4xl">
+          Interactive breakdown of my Grade A (4.00) quantitative research proposal supervised by <strong>Dr. Hamizah Binti Sahharon</strong> (Faculty of Communication &amp; Media Studies, UiTM Shah Alam), alongside my formal academic debate showcase.
+        </p>
+      </div>
+
+      <!-- Main Research Lab Container -->
+      <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl overflow-hidden shadow-sm mb-8">
+        <!-- Proposal Masthead Banner -->
+        <div class="p-6 sm:p-8 bg-navySlate text-white">
+          <p class="font-meta text-[11px] uppercase tracking-widest text-blue-200 mb-2">
+            QUANTITATIVE RESEARCH PROPOSAL • POSITIVIST PARADIGM
+          </p>
+          <h3 class="font-editorial text-xl sm:text-2xl lg:text-3xl font-bold leading-snug mb-3">
+            “Collective Norms, Stress Release Motivations, and Moshpit Activity Intensity as Predictors of Kinetic Indirect Communication Success Among Malaysian Generation Z”
+          </h3>
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-1 text-xs font-meta text-blue-100">
+            <span>Researcher: Nur Atiqah Natasya Binti Abd Samad (2024202338)</span>
+            <span>Supervisor: Dr. Hamizah Binti Sahharon</span>
+            <span>Institution: UiTM Shah Alam</span>
+          </div>
+        </div>
+
+        <!-- Research Explorer Tabs -->
+        <div class="border-b border-hairline dark:border-darkBorder px-4 sm:px-8 pt-4 flex flex-wrap gap-2 bg-newsprint/60 dark:bg-darkBg/60" role="tablist" aria-label="Research Proposal Explorer Tabs">
+          <button type="button" data-research-tab="framework" class="research-tab active-rtab px-4 py-2.5 rounded-t-lg text-xs font-meta uppercase tracking-wider font-semibold border-t border-x border-hairline dark:border-darkBorder bg-white dark:bg-darkCard text-crimson dark:text-red-400 -mb-px">
+            1. Interactive Conceptual Framework (IVs → DV)
+          </button>
+          <button type="button" data-research-tab="theory" class="research-tab px-4 py-2.5 rounded-t-lg text-xs font-meta uppercase tracking-wider font-medium text-neutral-600 dark:text-neutral-400 hover:text-ink dark:hover:text-white">
+            2. Theoretical Foundation
+          </button>
+          <button type="button" data-research-tab="methodology" class="research-tab px-4 py-2.5 rounded-t-lg text-xs font-meta uppercase tracking-wider font-medium text-neutral-600 dark:text-neutral-400 hover:text-ink dark:hover:text-white">
+            3. Quantitative Methodology &amp; SPSS Pipeline
+          </button>
+        </div>
+
+        <!-- TAB 1: Interactive Conceptual Framework -->
+        <div id="rtab-framework" class="research-panel p-6 sm:p-8">
+          <p class="text-xs font-meta uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-5">
+            Click any variable node below to inspect its Research Question (RQ), Hypothesis (H), and subcultural rationale:
+          </p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- Independent Variables Column (Left 5 cols) -->
+            <div class="lg:col-span-5 space-y-3">
+              <p class="font-meta text-[11px] uppercase tracking-widest text-navySlate dark:text-blue-300 font-semibold">Independent Variables (IV)</p>
+
+              <button type="button" onclick="selectVariable('iv1')" id="node-iv1" class="var-node active-node w-full text-left p-4 rounded-xl border-2 border-hairline dark:border-darkBorder bg-newsprint dark:bg-darkBg hover:border-crimson transition-all">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-meta text-[11px] font-semibold text-crimson dark:text-red-400">IV1 • RQ1 / H1</span>
+                  <span class="font-meta text-[10px] text-neutral-500">Click to inspect</span>
+                </div>
+                <p class="font-editorial text-lg font-bold">Collective Norms</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-0.5">Unwritten moshpit etiquette, spatial perimeters &amp; mutual-care rules</p>
+              </button>
+
+              <button type="button" onclick="selectVariable('iv2')" id="node-iv2" class="var-node w-full text-left p-4 rounded-xl border-2 border-hairline dark:border-darkBorder bg-newsprint dark:bg-darkBg hover:border-crimson transition-all">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-meta text-[11px] font-semibold text-crimson dark:text-red-400">IV2 • RQ2 / H2</span>
+                  <span class="font-meta text-[10px] text-neutral-500">Click to inspect</span>
+                </div>
+                <p class="font-editorial text-lg font-bold">Stress Release Motivations</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-0.5">Emotion-focused coping &amp; venting beyond cultural politeness</p>
+              </button>
+
+              <button type="button" onclick="selectVariable('iv3')" id="node-iv3" class="var-node w-full text-left p-4 rounded-xl border-2 border-hairline dark:border-darkBorder bg-newsprint dark:bg-darkBg hover:border-crimson transition-all">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-meta text-[11px] font-semibold text-crimson dark:text-red-400">IV3 • RQ3 / H3</span>
+                  <span class="font-meta text-[10px] text-neutral-500">Click to inspect</span>
+                </div>
+                <p class="font-editorial text-lg font-bold">Moshpit Activity Intensity</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400 mt-0.5">Degree of physical engagement, rhythmic synchronization &amp; crowd responsiveness</p>
+              </button>
+            </div>
+
+            <!-- Connector Arrow (Middle 2 cols) -->
+            <div class="lg:col-span-2 flex flex-col items-center justify-center py-2">
+              <div class="hidden lg:flex flex-col items-center gap-2 text-navySlate dark:text-blue-300">
+                <span class="font-meta text-[10px] uppercase tracking-widest">Predicts</span>
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <line x1="3" y1="12" x2="20" y2="12"></line>
+                  <polyline points="14 6 20 12 14 18"></polyline>
+                </svg>
+                <span class="font-meta text-[10px] uppercase tracking-widest">H1, H2, H3</span>
+              </div>
+              <div class="flex lg:hidden items-center gap-2 text-navySlate dark:text-blue-300">
+                <span class="font-meta text-[10px] uppercase tracking-widest">Predicts ↓</span>
+              </div>
+            </div>
+
+            <!-- Dependent Variable Column (Right 5 cols) -->
+            <div class="lg:col-span-5">
+              <p class="font-meta text-[11px] uppercase tracking-widest text-crimson dark:text-red-400 font-semibold mb-3">Dependent Variable (DV)</p>
+
+              <button type="button" onclick="selectVariable('dv')" id="node-dv" class="var-node w-full text-left p-6 rounded-xl border-2 border-hairline dark:border-darkBorder bg-crimson/5 dark:bg-crimson/10 hover:border-crimson transition-all">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="font-meta text-[11px] font-semibold text-crimson dark:text-red-400">OUTCOME CONSTRUCT • DV</span>
+                  <span class="font-meta text-[10px] text-neutral-500">Click to inspect</span>
+                </div>
+                <p class="font-editorial text-2xl font-bold mb-2">Kinetic Indirect Communication Success</p>
+                <p class="text-xs sm:text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                  Effectiveness of non-verbal physical interaction in conveying trust, empathy, solidarity, and mutual protection without spoken words.
+                </p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Variable Inspector Panel -->
+          <div id="variable-inspector" class="mt-6 p-5 sm:p-6 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span id="var-badge" class="font-meta text-xs uppercase tracking-wider px-2.5 py-1 rounded bg-crimson text-white font-semibold">IV1: Collective Norms</span>
+              <span id="var-citation" class="font-meta text-xs text-neutral-500 dark:text-neutral-400">Literature: Haenfler (2014); Lobak Merah (2024); 2CENTS (2024)</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+              <div class="p-3.5 rounded-lg bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder">
+                <p class="font-meta text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Research Question</p>
+                <p id="var-rq" class="text-sm font-medium">RQ1: What is the relationship between Collective Norms and Kinetic Indirect Communication Success?</p>
+              </div>
+              <div class="p-3.5 rounded-lg bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder">
+                <p class="font-meta text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Research Hypothesis</p>
+                <p id="var-hyp" class="text-sm font-medium">H1: Collective Norms significantly predict Kinetic Indirect Communication Success.</p>
+              </div>
+            </div>
+            <div>
+              <p class="font-meta text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Subcultural Context &amp; Rationale</p>
+              <p id="var-rationale" class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                Although outsiders often misinterpret underground punk, hardcore, and metal moshpits as chaotic riots, strict unwritten "moshpit etiquette" governs crowd space. Non-participants stand safely outside the perimeter, and the instant anyone falls, surrounding attendees immediately pause to shield and pull them back up—proving consensual discipline and mutual care.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Theoretical Foundation -->
+        <div id="rtab-theory" class="research-panel hidden p-6 sm:p-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-navySlate text-white font-semibold">Theory 01</span>
+              <h4 class="font-editorial text-2xl font-bold mt-3 mb-1">High-Context Communication Theory</h4>
+              <p class="font-meta text-xs text-neutral-500 dark:text-neutral-400 mb-4">Edward T. Hall (1976)</p>
+              <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-3">
+                Explains that in high-context cultures like Malaysia, meaning is conveyed through shared context, physical gestures, and non-verbal cues rather than explicit verbal directness.
+              </p>
+              <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                <strong>Application to Study:</strong> Extends Asian indirect communication beyond polite silence—demonstrating how moving with the crowd, respecting spatial boundaries, and lifting fallen peers communicate trust and empathy kinetically.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-crimson text-white font-semibold">Theory 02</span>
+              <h4 class="font-editorial text-2xl font-bold mt-3 mb-1">Collective Effervescence Theory</h4>
+              <p class="font-meta text-xs text-neutral-500 dark:text-neutral-400 mb-4">Émile Durkheim (1912)</p>
+              <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed mb-3">
+                Posits that when individuals gather and synchronize in shared rhythmic activity, they generate collective emotional energy that fosters unity, belonging, and social solidarity among strangers.
+              </p>
+              <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                <strong>Application to Study:</strong> Explains how collective norms, shared stress release, and physical intensity transform a crowd of strangers at independent gigs into an empathetic, self-regulating community.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Quantitative Methodology & SPSS Pipeline -->
+        <div id="rtab-methodology" class="research-panel hidden p-6 sm:p-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="p-5 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400">STEP 01 • SAMPLING</span>
+              <h4 class="font-editorial text-lg font-bold mt-1 mb-2">N = 384+ Gen Z Respondents</h4>
+              <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                Purposive non-probability sampling targeting Malaysian Gen Z (aged 18–29) gig attendees across Klang Valley, Penang, and Johor based on Krejcie &amp; Morgan (1970).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-xs font-bold text-navySlate dark:text-blue-300">STEP 02 • INSTRUMENT</span>
+              <h4 class="font-editorial text-lg font-bold mt-1 mb-2">5-Section Google Forms Survey</h4>
+              <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                Structured questionnaire with informed consent, demographics, and Sections A–D measured on a 5-point Likert scale (1 = Not at all to 5 = Strongly).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400">STEP 03 • PILOT TEST</span>
+              <h4 class="font-editorial text-lg font-bold mt-1 mb-2">Pilot Study (n = 30)</h4>
+              <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                1-week preliminary instrument validation following Johanson &amp; Brooks (2010) to verify item clarity, skewness/kurtosis normality (Hair et al., 2021), and Cronbach's Alpha (&gt; 0.70).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+              <span class="font-meta text-xs font-bold text-navySlate dark:text-blue-300">STEP 04 • SPSS ANALYTICS</span>
+              <h4 class="font-editorial text-lg font-bold mt-1 mb-2">Inferential Hypothesis Testing</h4>
+              <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                Analyzed in SPSS using Descriptive Statistics (mean, SD, frequency), Pearson Correlation Analysis, and Simple Linear Regression (Pallant, 2020).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Companion Feature Card: Formal Academic Debate -->
+      <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-sm">
+        <div class="max-w-3xl">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="font-meta text-[11px] uppercase tracking-wider px-2.5 py-1 rounded bg-crimson/10 text-crimson dark:text-red-400 font-semibold">Public Speaking &amp; Rhetoric</span>
+            <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2024 • Semester 1 • Effective Speaking</span>
+          </div>
+          <h3 class="font-editorial text-xl sm:text-2xl font-bold mb-2">
+            Formal Academic Debate — Polygamy Motion
+          </h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Researched, structured, and delivered persuasive arguments and live rebuttals in a formal academic debate on <strong>polygamy</strong> for <em>Effective Speaking</em> coursework, demonstrating sharp critical reasoning, ethical framing, and composure under live cross-examination.
+          </p>
+        </div>
+        <div class="shrink-0 flex flex-wrap gap-2 font-meta text-xs">
+          <span class="px-3 py-1.5 rounded-lg bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Argumentation</span>
+          <span class="px-3 py-1.5 rounded-lg bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Live Rebuttal</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: LEADERSHIP, LIVE SHOW PRODUCTION & SPORTS MEDIA TIMELINE -->
+    <section id="leadership" aria-labelledby="leadership-heading" class="py-12 border-t border-hairline dark:border-darkBorder">
+      <div class="mb-8">
+        <p class="font-meta text-xs uppercase tracking-widest text-crimson dark:text-red-400 font-semibold mb-1.5">03 / FIELD OPERATIONS &amp; GOVERNANCE</p>
+        <h2 id="leadership-heading" class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight">Leadership, Live Show Production &amp; Sports Media</h2>
+      </div>
+
+      <div class="relative pl-6 sm:pl-8 border-l-2 border-hairline dark:border-darkBorder space-y-6">
+        <!-- Item 1 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-crimson ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-crimson dark:text-red-400">AUGUST 2026 • NATIONAL MULTI-SPORT EVENT</span>
+            <span class="font-meta text-[11px] px-2.5 py-0.5 rounded bg-crimson/10 text-crimson dark:text-red-400">National Press Ops</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Media Volunteer — Sukan Malaysia (SUKMA)</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Supported national press operations, media coordination, and on-ground coverage during Malaysia's premier <strong>MuayThai</strong> championship.
+          </p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2026 (SEM 4 → SEM 5) • CAREER PROGRESSION</span>
+            <span class="font-meta text-[11px] px-2.5 py-0.5 rounded bg-navySlate/10 dark:bg-blue-400/15 text-navySlate dark:text-blue-300">Promoted to Floor Manager</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Event Emcee → Floor Manager — Fresh 2 Refresh 2026</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Hosted live stage segments as <strong>Emcee</strong> in Semester 4 and earned promotion to <strong>Floor Manager</strong> in Semester 5, directing live show flow, crew cues, and event timing.
+          </p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2026 • SEMESTER 4</span>
+            <span class="font-meta text-[11px] px-2.5 py-0.5 rounded bg-ink/5 dark:bg-white/10">Triple Role</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Emcee, Registration Committee &amp; Team Manager — Sukan Antara Fakulti (SAF) 2026</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Hosted the official <em>Penyerahan Bendera SAF</em> ceremony as <strong>Emcee</strong>, managed participant registration and invitations (<em>Pendaftaran dan Jemputan</em>), and served as <strong>Team Manager</strong> for the faculty badminton squad.
+          </p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2026 • SEMESTER 4</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Student Facilitator — MassCommight</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Guided and mentored incoming Faculty of Communication and Media Studies students during faculty orientation.
+          </p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2025 • SEMESTER 3</span>
+            <span class="font-meta text-[11px] px-2.5 py-0.5 rounded bg-ink/5 dark:bg-white/10">VIP &amp; Artist Protocol</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Liaison Officer — Anugerah Carta IKIM FM 2025</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Coordinated artist and VIP schedules, hospitality, and backstage movement throughout a national radio awards broadcast.
+          </p>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2025 • SEMESTER 3</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Sponsorship &amp; Food Bureau Crew (Biro Tajaan dan Makanan) — MassRec 2026</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Handled sponsor outreach, vendor coordination, and food logistics for the faculty recreation and sports event.
+          </p>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="relative bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-5 sm:p-6 shadow-sm">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-ink dark:bg-white ring-4 ring-newsprint dark:ring-darkBg"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="font-meta text-xs font-semibold text-neutral-600 dark:text-neutral-400">2025 – 2026 • SEM 1 – SEM 2</span>
+            <span class="font-meta text-[11px] px-2.5 py-0.5 rounded bg-ink/5 dark:bg-white/10">Student Secretariat</span>
+          </div>
+          <h3 class="font-editorial text-xl font-bold mb-1.5">Dual-Bureau Exco Member — SMFKPM, UiTM</h3>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Active member of <em>Exco Pembangunan Mahasiswa</em> (Session 2025/2026) and subsequently selected into <em>Exco Multimedia dan Publisiti</em> (Session 2025/2026) to produce publicity visuals and digital campaigns.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: EDUCATION, HONORS & CORE TOOLKIT -->
+    <section id="credentials" aria-labelledby="credentials-heading" class="py-12 border-t border-hairline dark:border-darkBorder">
+      <div class="mb-8">
+        <p class="font-meta text-xs uppercase tracking-widest text-crimson dark:text-red-400 font-semibold mb-1.5">04 / CREDENTIALS &amp; CAPABILITIES</p>
+        <h2 id="credentials-heading" class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight">Education, Honors &amp; Core Toolkit</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+        <!-- Education Column (7 cols) -->
+        <div class="lg:col-span-7 bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 sm:p-8 shadow-sm">
+          <h3 class="font-editorial text-2xl font-bold mb-5 pb-3 border-b border-hairline dark:border-darkBorder">Education</h3>
+
+          <!-- UiTM -->
+          <div class="mb-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+              <h4 class="font-editorial text-lg font-bold">Universiti Teknologi MARA (UiTM), Shah Alam</h4>
+              <span class="font-meta text-xs text-crimson dark:text-red-400 font-semibold">2024 – Present</span>
+            </div>
+            <p class="text-sm font-semibold text-neutral-800 dark:text-neutral-200 mb-2">
+              Bachelor of Mass Communication (Hons.) in Journalism <span class="font-normal text-neutral-500">(Completed Semesters 1–5)</span>
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4 font-meta text-xs">
+              <span class="px-2.5 py-1 rounded bg-navySlate text-white font-semibold">CGPA 3.63 (Semester 4)</span>
+              <span class="px-2.5 py-1 rounded bg-crimson text-white font-semibold">Dean's List Award (Anugerah Dekan) Sem 1–3</span>
+            </div>
+
+            <!-- Interactive Coursework Toggle -->
+            <div class="pt-3 border-t border-hairline/70 dark:border-darkBorder/70">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="font-meta text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Specialized Journalism &amp; Media Coursework (11 Courses)</span>
+                <button type="button" id="toggle-courses" class="font-meta text-[11px] text-crimson dark:text-red-400 hover:underline">
+                  Collapse
+                </button>
+              </div>
+              <div id="coursework-pills" class="flex flex-wrap gap-1.5">
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">News Writing and Reporting</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Digital Journalism</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Broadcast Journalism</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Graphic and Creative Design</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Science &amp; Environmental Journalism</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Data Analytic and Investigative Journalism</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Business and Economic Journalism</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Feature Writing for E-zine</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Newspaper Management and Production</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Communication Research (COM569)</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">Effective Speaking</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SMK Majakir -->
+          <div class="pt-5 border-t border-hairline dark:border-darkBorder">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+              <h4 class="font-editorial text-lg font-bold">Sekolah Menengah Majakir, Papar, Sabah</h4>
+              <span class="font-meta text-xs text-neutral-500 dark:text-neutral-400">2018 – 2023</span>
+            </div>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300">
+              Sijil Pelajaran Malaysia (SPM) — <strong class="font-semibold text-ink dark:text-white">4A</strong>
+            </p>
+          </div>
+        </div>
+
+        <!-- Honors & Awards Column (5 cols) -->
+        <div class="lg:col-span-5 bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 sm:p-8 shadow-sm">
+          <h3 class="font-editorial text-2xl font-bold mb-5 pb-3 border-b border-hairline dark:border-darkBorder">Honors, Awards &amp; Forums</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">01</span>
+              <div>
+                <p class="font-semibold">3x Dean's List Award (Anugerah Dekan)</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">Universiti Teknologi MARA (UiTM) • Semesters 1–3</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">02</span>
+              <div>
+                <p class="font-semibold">Grade A (4.00) — Quantitative Communication Research Proposal</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">Communication Research (COM569) • 2026</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">03</span>
+              <div>
+                <p class="font-semibold">Top 25 Winners — The StarROAR Junior Reporter Contest</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">National Youth Journalism Competition</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">04</span>
+              <div>
+                <p class="font-semibold">Best Group Winner — Commecon Team Building Programme</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">UiTM Melaka Kampus Alor Gajah • 2025</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">05</span>
+              <div>
+                <p class="font-semibold">Best Female Participant — Modul Kepimpinan Survival Bangsa</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">Leadership &amp; Resilience Module • 2024 (Sem 1)</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-meta text-xs font-bold text-crimson dark:text-red-400 mt-0.5">06</span>
+              <div>
+                <p class="font-semibold">Participant — Youth Nusantara Forum</p>
+                <p class="text-xs text-neutral-600 dark:text-neutral-400">Regional Youth Discourse • 2025 (Sem 2)</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skills & Languages Matrix -->
+      <div class="bg-white dark:bg-darkCard border border-hairline dark:border-darkBorder rounded-xl p-6 sm:p-8 shadow-sm">
+        <h3 class="font-editorial text-2xl font-bold mb-5 pb-3 border-b border-hairline dark:border-darkBorder">Skills &amp; Languages Matrix</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <p class="font-meta text-[11px] uppercase tracking-wider text-crimson dark:text-red-400 font-semibold mb-2">Editorial &amp; Broadcast</p>
+            <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              News &amp; Feature Writing, Investigative &amp; Data Reporting, Live Broadcast Anchoring, Teleprompter Delivery, Mobile Journalism (MoJo), On-Camera Interviewing, E-Zine &amp; Newspaper Production
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <p class="font-meta text-[11px] uppercase tracking-wider text-crimson dark:text-red-400 font-semibold mb-2">Visual, Web &amp; Social</p>
+            <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              Canva, Editorial Magazine Layout Design, Outdoor Billboard &amp; Poster Design, Google Sites Web Design, Multi-Campaign Social Media Content Creation
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <p class="font-meta text-[11px] uppercase tracking-wider text-navySlate dark:text-blue-300 font-semibold mb-2">Research &amp; Analytics</p>
+            <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              Quantitative Survey Design (Google Forms), SPSS Statistical Analysis (Reliability, Normality, Pearson Correlation, Simple Linear Regression), Academic Research Writing
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <p class="font-meta text-[11px] uppercase tracking-wider text-crimson dark:text-red-400 font-semibold mb-2">Events &amp; Live Production</p>
+            <p class="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              Floor Management, Stage Emceeing, Academic Debating, VIP &amp; Artist Liaison, Sponsorship &amp; F&amp;B Logistics, Sports Team Management
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder">
+            <p class="font-meta text-[11px] uppercase tracking-wider text-navySlate dark:text-blue-300 font-semibold mb-2">Languages</p>
+            <ul class="text-xs text-neutral-700 dark:text-neutral-300 space-y-1.5">
+              <li><strong>Bahasa Melayu:</strong> Native</li>
+              <li><strong>English:</strong> Proficient</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER COLOPHON -->
+  <footer class="border-t border-hairline dark:border-darkBorder bg-white dark:bg-darkCard">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <p class="font-editorial text-lg font-bold">Nur Atiqah Natasya Binti Abd Samad</p>
+          <p class="text-xs text-neutral-600 dark:text-neutral-400">
+            Bachelor of Mass Communication (Hons.) in Journalism • Universiti Teknologi MARA (UiTM), Shah Alam
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 text-xs font-meta">
+          <button type="button" onclick="copyText('nasyasamadd@gmail.com', 'Email copied: nasyasamadd@gmail.com')" class="px-3 py-1.5 rounded-lg border border-hairline dark:border-darkBorder hover:border-crimson dark:hover:border-red-400 transition-colors">
+            nasyasamadd@gmail.com
+          </button>
+          <button type="button" onclick="copyText('016-801 0435', 'Phone number copied: 016-801 0435')" class="px-3 py-1.5 rounded-lg border border-hairline dark:border-darkBorder hover:border-crimson dark:hover:border-red-400 transition-colors">
+            016-801 0435
+          </button>
+          <span class="px-3 py-1.5 rounded-lg bg-newsprint dark:bg-darkBg border border-hairline dark:border-darkBorder text-neutral-600 dark:text-neutral-400">
+            Hosted on GitHub Pages • Built for Internship Applications
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // 1. Light / Dark Mode Toggle with LocalStorage Persistence
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+
+    if (
+      localStorage.getItem('theme') === 'dark' ||
+      (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)
+    ) {
+      htmlEl.classList.add('dark');
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // 2. Copy to Clipboard with Toast Notification (Fallback using execCommand for iframe compatibility)
+    let toastTimeout;
+    function copyText(text, label) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).catch(() => {});
+        }
+      }
+      document.body.removeChild(textarea);
+
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toast-message');
+      toastMessage.textContent = label || 'Copied to clipboard';
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-3');
+      }, 2600);
+    }
+
+    // 3. Portfolio Category Filter Logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const workCards = document.querySelectorAll('.work-card');
+
+    function applyCategoryFilter(category) {
+      filterButtons.forEach((btn) => {
+        const isSelected = btn.getAttribute('data-filter') === category;
+        if (isSelected) {
+          btn.classList.add('bg-ink', 'dark:bg-white', 'text-white', 'dark:text-ink', 'border-ink', 'dark:border-white');
+          btn.classList.remove('bg-white', 'dark:bg-darkCard', 'text-neutral-700', 'dark:text-neutral-300', 'border-hairline', 'dark:border-darkBorder');
+        } else {
+          btn.classList.remove('bg-ink', 'dark:bg-white', 'text-white', 'dark:text-ink', 'border-ink', 'dark:border-white');
+          btn.classList.add('bg-white', 'dark:bg-darkCard', 'text-neutral-700', 'dark:text-neutral-300', 'border-hairline', 'dark:border-darkBorder');
+        }
+      });
+
+      workCards.forEach((card) => {
+        const cardCat = card.getAttribute('data-category');
+        card.classList.remove('fade-in');
+        if (category === 'All Works' || cardCat === category) {
+          card.classList.remove('hidden-card');
+          void card.offsetWidth; // trigger reflow for smooth fade
+          card.classList.add('fade-in');
+        } else {
+          card.classList.add('hidden-card');
+        }
+      });
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyCategoryFilter(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // Top nav jump links automatically activate matching portfolio category
+    document.querySelectorAll('.nav-jump').forEach((link) => {
+      link.addEventListener('click', () => {
+        const targetFilter = link.getAttribute('data-filter-jump');
+        if (targetFilter) {
+          applyCategoryFilter(targetFilter);
+        }
+      });
+    });
+
+    // 4. Interactive Research Lab Tabs
+    const researchTabs = document.querySelectorAll('.research-tab');
+    const researchPanels = document.querySelectorAll('.research-panel');
+
+    researchTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetId = 'rtab-' + tab.getAttribute('data-research-tab');
+
+        researchTabs.forEach((t) => {
+          t.classList.remove('bg-white', 'dark:bg-darkCard', 'text-crimson', 'dark:text-red-400', 'border-t', 'border-x', 'border-hairline', 'dark:border-darkBorder', '-mb-px', 'font-semibold');
+          t.classList.add('text-neutral-600', 'dark:text-neutral-400', 'font-medium');
+        });
+
+        tab.classList.add('bg-white', 'dark:bg-darkCard', 'text-crimson', 'dark:text-red-400', 'border-t', 'border-x', 'border-hairline', 'dark:border-darkBorder', '-mb-px', 'font-semibold');
+        tab.classList.remove('text-neutral-600', 'dark:text-neutral-400', 'font-medium');
+
+        researchPanels.forEach((panel) => {
+          if (panel.id === targetId) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 5. Interactive Conceptual Framework Variable Explorer
+    const variableData = {
+      iv1: {
+        badge: 'IV1: Collective Norms',
+        citation: 'Literature: Haenfler (2014); Lobak Merah (2024); 2CENTS (2024)',
+        rq: 'RQ1: What is the relationship between Collective Norms and Kinetic Indirect Communication Success?',
+        hyp: 'H1: Collective Norms significantly predict Kinetic Indirect Communication Success.',
+        rationale:
+          'Although outsiders often misinterpret underground punk, hardcore, and metal moshpits as chaotic riots, strict unwritten "moshpit etiquette" governs crowd space. Non-participants stand safely outside the perimeter, and the instant anyone falls, surrounding attendees immediately pause to shield and pull them back up—proving consensual discipline and mutual care.'
+      },
+      iv2: {
+        badge: 'IV2: Stress Release Motivations',
+        citation: 'Literature: Lazarus & Folkman (1984); Ariffin (2020)',
+        rq: 'RQ2: What is the relationship between Stress Release Motivations and Kinetic Indirect Communication Success?',
+        hyp: 'H2: Stress Release Motivations significantly predict Kinetic Indirect Communication Success.',
+        rationale:
+          'In Malaysian society, cultural norms around politeness and saving face (menjaga air muka) discourage young people from venting stress openly. Paid independent gigs serve as an intentional emotion-focused coping outlet where physical movement turns unvoiced anxiety into cathartic relief without breaching social harmony.'
+      },
+      iv3: {
+        badge: 'IV3: Moshpit Activity Intensity',
+        citation: 'Literature: Liew & Fu (2006); Ariffin (2020)',
+        rq: 'RQ3: What is the relationship between Moshpit Activity Intensity and Kinetic Indirect Communication Success?',
+        hyp: 'H3: Moshpit Activity Intensity significantly predicts Kinetic Indirect Communication Success.',
+        rationale:
+          'Measures the degree of physical involvement—jumping, running, moving to live music beats, and heightened spatial awareness. Higher engagement requires rapid non-verbal responsiveness to surrounding bodies while upholding unwritten safety boundaries.'
+      },
+      dv: {
+        badge: 'DV: Kinetic Indirect Communication Success',
+        citation: 'Literature: Birdwhistell (1970) Kinesics; Hall (1976); Durkheim (1912)',
+        rq: 'Core Study Focus: Measuring non-verbal communication effectiveness across RQ1, RQ2, and RQ3.',
+        hyp: 'Predicted jointly and individually by Collective Norms (H1), Stress Release Motivations (H2), and Moshpit Activity Intensity (H3).',
+        rationale:
+          'Defined as the degree to which participants successfully transmit trust, empathy, social solidarity, and mutual protection solely through physical movement and shared crowd etiquette—without relying on spoken words.'
+      }
+    };
+
+    function selectVariable(key) {
+      const data = variableData[key];
+      if (!data) return;
+
+      document.querySelectorAll('.var-node').forEach((n) => n.classList.remove('active-node'));
+      const activeNode = document.getElementById('node-' + key);
+      if (activeNode) activeNode.classList.add('active-node');
+
+      document.getElementById('var-badge').textContent = data.badge;
+      document.getElementById('var-citation').textContent = data.citation;
+      document.getElementById('var-rq').textContent = data.rq;
+      document.getElementById('var-hyp').textContent = data.hyp;
+      document.getElementById('var-rationale').textContent = data.rationale;
+    }
+
+    // 6. Coursework Expand / Collapse Toggle
+    const toggleCoursesBtn = document.getElementById('toggle-courses');
+    const courseworkPills = document.getElementById('coursework-pills');
+
+    toggleCoursesBtn.addEventListener('click', () => {
+      const isHidden = courseworkPills.classList.toggle('hidden');
+      toggleCoursesBtn.textContent = isHidden ? 'Expand' : 'Collapse';
+    });
+  </script>
+</body>
+</html>
+```
