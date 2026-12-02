@@ -1,0 +1,572 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae — Nur Atiqah Natasya Binti Abd Samad</title>
+  <meta name="description" content="Formal Curriculum Vitae of Nur Atiqah Natasya Binti Abd Samad — Final-Year Bachelor of Mass Communication (Hons.) in Journalism Student, Universiti Teknologi MARA (UiTM) Shah Alam." />
+
+  <!-- Classic Formal Editorial & Document Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            backdrop: '#F3F4F6',
+            sheet: '#FFFFFF',
+            ink: '#111827',
+            charcoal: '#374151',
+            slateMuted: '#4B5563',
+            hairline: '#D1D5DB',
+            accentLink: '#1E3A8A'
+          },
+          fontFamily: {
+            serif: ['"Libre Baskerville"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F3F4F6;
+      color: #111827;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    .cv-serif {
+      font-family: 'Libre Baskerville', Georgia, serif;
+    }
+
+    .cv-link {
+      color: #1E3A8A;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: 1px;
+      transition: color 0.15s ease;
+    }
+    .cv-link:hover {
+      color: #111827;
+    }
+
+    /* Clean Print / Save-as-PDF Formatting */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .cv-sheet {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+      }
+      section {
+        break-inside: avoid-page;
+      }
+      a.cv-link {
+        color: #111827 !important;
+        text-decoration: underline !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gray-900 selection:text-white">
+
+  <!-- Non-intrusive Clipboard Notification -->
+  <div id="toast" role="status" aria-live="polite" class="no-print fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+    <div class="bg-ink text-white px-4 py-2 rounded shadow-md text-xs font-medium">
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Formal Top Utility Bar (Hidden when printing/saving to PDF) -->
+  <header class="no-print sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <nav aria-label="CV Sections" class="flex items-center gap-4 sm:gap-5 overflow-x-auto text-xs font-medium text-slateMuted whitespace-nowrap">
+        <a href="#summary" class="hover:text-ink transition-colors">Summary</a>
+        <a href="#education" class="hover:text-ink transition-colors">Education</a>
+        <a href="#journalism" class="hover:text-ink transition-colors">Journalism &amp; Broadcast</a>
+        <a href="#research" class="hover:text-ink transition-colors">Research</a>
+        <a href="#design-digital" class="hover:text-ink transition-colors">Design &amp; Digital</a>
+        <a href="#leadership" class="hover:text-ink transition-colors">Leadership &amp; Events</a>
+        <a href="#honors" class="hover:text-ink transition-colors">Honors &amp; Skills</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          onclick="copyValue('nasyasamadd@gmail.com', 'Copied email: nasyasamadd@gmail.com')"
+          class="hidden sm:inline-block px-3 py-1.5 rounded border border-hairline bg-white hover:bg-gray-50 text-ink text-xs font-medium transition-colors"
+        >
+          Copy Email
+        </button>
+        <button
+          type="button"
+          onclick="window.print()"
+          class="px-3.5 py-1.5 rounded bg-ink hover:bg-charcoal text-white text-xs font-medium transition-colors"
+        >
+          Print / Save PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FORMAL CURRICULUM VITAE DOCUMENT SHEET -->
+  <main class="max-w-4xl mx-auto my-6 sm:my-10 px-3 sm:px-0">
+    <article class="cv-sheet bg-sheet border border-hairline shadow-sm px-6 sm:px-12 py-10 sm:py-12">
+
+      <!-- HEADER -->
+      <header class="text-center pb-5 border-b-2 border-ink">
+        <h1 class="cv-serif text-2xl sm:text-3xl font-bold tracking-tight text-ink uppercase">
+          Nur Atiqah Natasya Binti Abd Samad
+        </h1>
+        <p class="mt-2 text-xs sm:text-sm text-charcoal">
+          Kg Buang Sayang 1, Papar, Sabah / Shah Alam, Selangor, Malaysia
+          <span class="mx-2 text-gray-400">|</span>
+          <button type="button" onclick="copyValue('016-801 0435', 'Copied phone: 016-801 0435')" class="hover:underline">016-801 0435</button>
+          <span class="mx-2 text-gray-400">|</span>
+          <a href="mailto:nasyasamadd@gmail.com" class="cv-link">nasyasamadd@gmail.com</a>
+        </p>
+        <p class="mt-1 text-xs font-medium text-slateMuted">
+          Bachelor of Mass Communication (Hons.) in Journalism — Universiti Teknologi MARA (UiTM), Shah Alam
+        </p>
+      </header>
+
+      <!-- 01. PROFESSIONAL SUMMARY -->
+      <section id="summary" class="mt-6">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Professional Summary
+        </h2>
+        <p class="text-sm text-charcoal leading-relaxed">
+          I am a final-year Bachelor of Mass Communication (Hons.) in Journalism student at Universiti Teknologi MARA (UiTM), Shah Alam, maintaining a <strong>3.63 CGPA</strong> with three consecutive <strong>Dean’s List Awards (<em>Anugerah Dekan</em>)</strong>. My practical experience spans print and digital feature journalism (<em>Sasaran Magazine</em>, <em>Shah Alam Times</em>), live studio news anchoring (<em>B.T News</em>), mobile journalism and on-camera field reporting, quantitative communication research (Grade A, 4.00), editorial layout and campaign design, and live event production—including national sports media operations for <strong>SUKMA 2026</strong> and artist liaison for <strong>Anugerah Carta IKIM FM 2025</strong>. I am seeking an internship opportunity where I can contribute disciplined writing, visual storytelling, and on-ground coordination to an editorial, broadcast, public relations, or corporate communications team.
+        </p>
+      </section>
+
+      <!-- 02. EDUCATION -->
+      <section id="education" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Education
+        </h2>
+
+        <div class="mb-4">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="text-sm font-bold text-ink">Universiti Teknologi MARA (UiTM), Shah Alam</h3>
+            <span class="text-xs font-medium text-slateMuted">2024 – Present</span>
+          </div>
+          <p class="text-sm italic text-charcoal">
+            Bachelor of Mass Communication (Hons.) in Journalism (Completed Semesters 1–5)
+          </p>
+          <ul class="mt-1.5 list-disc list-outside ml-5 space-y-1 text-sm text-charcoal">
+            <li>
+              <strong>Academic Standing:</strong> CGPA <strong>3.63</strong> (Semester 4) &nbsp;|&nbsp; <strong>Dean’s List Award (<em>Anugerah Dekan</em>):</strong> Semesters 1, 2, and 3
+            </li>
+            <li>
+              <strong>Relevant Coursework:</strong> News Writing and Reporting, Digital Journalism, Broadcast Journalism, Graphic and Creative Design, Science &amp; Environmental Journalism, Data Analytic and Investigative Journalism, Business and Economic Journalism, Feature Writing for E-zine, Newspaper Management and Production, Communication Research (COM569), and Effective Speaking
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="text-sm font-bold text-ink">Sekolah Menengah Majakir, Papar, Sabah</h3>
+            <span class="text-xs font-medium text-slateMuted">2018 – 2023</span>
+          </div>
+          <p class="text-sm text-charcoal">
+            Sijil Pelajaran Malaysia (SPM) — <strong>4A</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- 03. PORTFOLIO HYPERLINKS INDEX -->
+      <section id="portfolio-links" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Selected Work &amp; Digital Portfolio Hyperlinks
+        </h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-hairline text-xs uppercase tracking-wider text-slateMuted">
+                <th class="py-2 pr-4 font-semibold">Category</th>
+                <th class="py-2 pr-4 font-semibold">Project / Publication Title</th>
+                <th class="py-2 font-semibold">Direct Link</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 text-charcoal">
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Editorial Writing</td>
+                <td class="py-2 pr-4"><em>Shah Alam Times</em> — Published Feature Article 1 (Sem 4, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://share.google/doptdMPyueNGfZ9ze" target="_blank" rel="noopener noreferrer" class="cv-link">Read Article 1 ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Editorial Writing</td>
+                <td class="py-2 pr-4"><em>Shah Alam Times</em> — Published Feature Article 2 (Sem 4, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://share.google/dz9kGCQ02vNLToCOi" target="_blank" rel="noopener noreferrer" class="cv-link">Read Article 2 ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Live Broadcast</td>
+                <td class="py-2 pr-4"><em>B.T News</em> — Live Studio News Anchor Broadcast (Sem 2, 2025)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://www.youtube.com/live/IlCPVKXO_pE?si=EozR6ZI1Sx6r0BE_" target="_blank" rel="noopener noreferrer" class="cv-link">Watch Broadcast ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Video Journalism</td>
+                <td class="py-2 pr-4">On-Camera Interview &amp; Feature Video Production (Sem 3, 2025)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://youtu.be/d1I97N-C5JE?si=Aw2aSo1YQFedRQtw" target="_blank" rel="noopener noreferrer" class="cv-link">Watch Video ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Web Journalism</td>
+                <td class="py-2 pr-4"><em>Environment Meow</em> — Science &amp; Environment Reporting Website (Sem 4, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://sites.google.com/student.uitm.edu.my/environmentmeow?usp=sharing&pli=1&authuser=1" target="_blank" rel="noopener noreferrer" class="cv-link">Visit Website ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Editorial Design</td>
+                <td class="py-2 pr-4">Buy Now, Pay Later (BNPL) Consumer Awareness Poster — <em>Shah Alam Times</em> (Sem 4, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://canva.link/yj22vcob1cgu1nm" target="_blank" rel="noopener noreferrer" class="cv-link">View Poster ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Interactive Design</td>
+                <td class="py-2 pr-4">Interactive Poster — Science &amp; Environmental Journalism (Sem 4, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://canva.link/zdp5rgegq7rw019" target="_blank" rel="noopener noreferrer" class="cv-link">View Poster ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Outdoor Advertising</td>
+                <td class="py-2 pr-4"><em>Klik Bijak</em> Public Awareness Billboard &amp; Poster Design (Sem 1, 2024)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://canva.link/wh5re86xyhkhqnl" target="_blank" rel="noopener noreferrer" class="cv-link">View Billboard ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Event Publicity</td>
+                <td class="py-2 pr-4">FYP e-Colloquium Panelists Promotional Poster (Sem 5, 2026)</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://canva.link/5m720lqosw4pbrq" target="_blank" rel="noopener noreferrer" class="cv-link">View Poster ↗</a></td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4 font-medium text-ink whitespace-nowrap">Event Publicity</td>
+                <td class="py-2 pr-4">FYP Event Committee (AJK) Promotional Poster</td>
+                <td class="py-2 whitespace-nowrap"><a href="https://canva.link/bb5adsy2al6s4ry" target="_blank" rel="noopener noreferrer" class="cv-link">View Poster ↗</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 04. JOURNALISM, EDITORIAL & BROADCAST EXPERIENCE -->
+      <section id="journalism" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Journalism, Editorial &amp; Broadcast Experience
+        </h2>
+
+        <div class="space-y-4 text-sm text-charcoal">
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Contributing Writer &amp; Editorial Layout Designer — <em>Sasaran Magazine</em></h3>
+              <span class="text-xs font-medium text-slateMuted">2025 (Semester 3)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>Researched, wrote, and published <strong>three feature articles</strong> for the Faculty of Communication and Media Studies magazine.</li>
+              <li>Conceptualized and designed <strong>9 complete editorial page layouts from scratch</strong> across all published spreads (<strong>Pages 53–54, 69–71, and 127–130</strong>).</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Contributing Writer &amp; Infographic Designer — <em>Shah Alam Times</em></h3>
+              <span class="text-xs font-medium text-slateMuted">2026 (Semester 4)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Reported, wrote, and published two editorial pieces for the digital publication:
+                <a href="https://share.google/doptdMPyueNGfZ9ze" target="_blank" rel="noopener noreferrer" class="cv-link">Published Article 1</a> and
+                <a href="https://share.google/dz9kGCQ02vNLToCOi" target="_blank" rel="noopener noreferrer" class="cv-link">Published Article 2</a>.
+              </li>
+              <li>
+                Designed an informational <a href="https://canva.link/yj22vcob1cgu1nm" target="_blank" rel="noopener noreferrer" class="cv-link">Buy Now, Pay Later (BNPL) Consumer Awareness Poster</a> to accompany editorial coverage.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">News Anchor — <em>B.T News</em> (Live Studio Broadcast Project)</h3>
+              <span class="text-xs font-medium text-slateMuted">2025 (Semester 2)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Anchored and delivered a <a href="https://www.youtube.com/live/IlCPVKXO_pE?si=EozR6ZI1Sx6r0BE_" target="_blank" rel="noopener noreferrer" class="cv-link">live studio broadcast news segment</a>, managing script pacing, teleprompter delivery, vocal authority, and live production cues.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Multimedia &amp; Mobile Journalist (MoJo) — Digital Journalism Coursework</h3>
+              <span class="text-xs font-medium text-slateMuted">2025 (Semester 3)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Conducted field interviews and produced a narrative <a href="https://youtu.be/d1I97N-C5JE?si=Aw2aSo1YQFedRQtw" target="_blank" rel="noopener noreferrer" class="cv-link">YouTube feature video report</a>.
+              </li>
+              <li>
+                Produced end-to-end Mobile Journalism (MoJo) packages and on-location stand-upper reports, including an investigative vox-pop feature for <em>Journolife News</em> on cinema age rating enforcement at GSC Mid Valley Southkey, Johor Bahru.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. ACADEMIC RESEARCH & PUBLIC SPEAKING -->
+      <section id="research" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Academic Research &amp; Public Speaking
+        </h2>
+
+        <div class="space-y-4 text-sm text-charcoal">
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Quantitative Communication Researcher — Communication Research (COM569)</h3>
+              <span class="text-xs font-medium text-slateMuted">2026</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Authored a quantitative research proposal titled <em>“Collective Norms, Stress Release Motivations, and Moshpit Activity Intensity as Predictors of Kinetic Indirect Communication Success Among Malaysian Generation Z”</em> (supervised by Dr. Hamizah Binti Sahharon), earning a <strong>Grade A (4.00)</strong>.
+              </li>
+              <li>
+                Developed a 5-section structured survey instrument via Google Forms targeting <strong>384+ Malaysian Generation Z respondents (aged 18–29)</strong> and designed SPSS statistical testing workflows (pilot study <em>n</em> = 30, skewness/kurtosis normality, Cronbach’s alpha reliability, descriptive statistics, Pearson correlation, and simple linear regression), grounded in Hall’s High-Context Communication Theory and Durkheim’s Collective Effervescence Theory.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Formal Academic Debate Speaker — <em>Effective Speaking</em> Coursework</h3>
+              <span class="text-xs font-medium text-slateMuted">2024 (Semester 1)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Researched, structured, and delivered persuasive arguments and live cross-examination rebuttals in a formal collegiate debate on the motion of <strong>polygamy</strong>.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. DIGITAL CONTENT CREATION & VISUAL / WEB DESIGN -->
+      <section id="design-digital" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Digital Content Creation &amp; Visual / Web Design
+        </h2>
+
+        <div class="space-y-4 text-sm text-charcoal">
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Digital Content Creator — Faculty &amp; Inter-Campus Campaigns</h3>
+              <span class="text-xs font-medium text-slateMuted">2025 – 2026 (Sem 2 – Sem 3)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Produced social media and promotional digital content across six faculty and inter-campus initiatives: <em>Commlympic</em> (<strong>3 content pieces</strong>, Sem 3 2025), <em>Pengundian JPF</em> (<strong>2 content pieces</strong>, Sem 3 2025), <em>MassComm Excellence Award</em> (<strong>1 content piece</strong>, Sem 3 2025), <em>SIDAH</em> under Exco Multimedia (Sem 3 2026), and <em>1 Week 1 Sharing</em> (Sem 2 2025).
+              </li>
+              <li>
+                Created digital campaign content for <em>Commecon</em> under SMFKPM at UiTM Melaka Kampus Alor Gajah (Sem 2 2025), contributing to the team winning <strong>Best Group Winner</strong>.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Graphic &amp; Web Designer — Academic &amp; Event Projects</h3>
+              <span class="text-xs font-medium text-slateMuted">2024 – 2026 (Sem 1 – Sem 5)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                <strong>Web Design:</strong> Built and structured <a href="https://sites.google.com/student.uitm.edu.my/environmentmeow?usp=sharing&pli=1&authuser=1" target="_blank" rel="noopener noreferrer" class="cv-link">Environment Meow (Environment and Science Reporting Website)</a> on Google Sites (Sem 4, 2026).
+              </li>
+              <li>
+                <strong>Outdoor Campaign Billboard &amp; Poster:</strong> Designed a public awareness <a href="https://canva.link/wh5re86xyhkhqnl" target="_blank" rel="noopener noreferrer" class="cv-link">Klik Bijak Billboard &amp; Poster</a> from scratch for Graphic Design coursework (Sem 1, 2024).
+              </li>
+              <li>
+                <strong>Academic &amp; Event Posters:</strong> Designed promotional and informational graphics including the <a href="https://canva.link/zdp5rgegq7rw019" target="_blank" rel="noopener noreferrer" class="cv-link">Interactive Poster for Science &amp; Environment</a> (Sem 4, 2026), the <a href="https://canva.link/5m720lqosw4pbrq" target="_blank" rel="noopener noreferrer" class="cv-link">FYP e-Colloquium Panelists Poster</a> (Sem 5, 2026), and the <a href="https://canva.link/bb5adsy2al6s4ry" target="_blank" rel="noopener noreferrer" class="cv-link">FYP Event Committee (AJK) Poster</a>.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. STUDENT LEADERSHIP, EVENT PRODUCTION & VOLUNTEERING -->
+      <section id="leadership" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Student Leadership, Event Production &amp; Volunteering
+        </h2>
+
+        <div class="space-y-3 text-sm text-charcoal">
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Dual-Bureau Exco Member — Sekretariat Mahasiswa Fakulti Komunikasi dan Pengajian Media (SMFKPM)</h3>
+              <span class="text-xs font-medium text-slateMuted">2025 – 2026 (Sem 1 – Sem 2)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Served as an active member of <strong>Exco Pembangunan Mahasiswa</strong> (Session 2025/2026, Sem 1–2) and was appointed to <strong>Exco Multimedia dan Publisiti</strong> (Session 2025/2026, Sem 2) to produce publicity materials and execute faculty-wide student programs.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Media Volunteer — Sukan Malaysia (SUKMA) XXII Selangor</h3>
+              <span class="text-xs font-medium text-slateMuted">August 2026</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Supported national press operations, media coordination, and on-ground coverage during Malaysia’s premier MuayThai championship.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Event Emcee &amp; Floor Manager — <em>Fresh 2 Refresh 2026</em></h3>
+              <span class="text-xs font-medium text-slateMuted">2026 (Sem 4 – Sem 5)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Hosted live stage segments as <strong>Event Emcee</strong> in Semester 4 and earned promotion to <strong>Floor Manager</strong> in Semester 5, directing live show flow, crew coordination, and stage timing.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Liaison Officer — <em>Anugerah Carta IKIM FM 2025</em></h3>
+              <span class="text-xs font-medium text-slateMuted">2025 (Semester 3)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Coordinated artist and VIP schedules, hospitality, and backstage movement throughout a national radio music awards broadcast.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Official Emcee, Registration Committee &amp; Team Manager — <em>Sukan Antara Fakulti (SAF) 2026</em></h3>
+              <span class="text-xs font-medium text-slateMuted">2026 (Semester 4)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Hosted the official <em>Penyerahan Bendera SAF 2026</em> ceremony as <strong>Emcee</strong>, managed participant registration and invitations (<em>Pendaftaran dan Jemputan</em>), and served as <strong>Team Manager</strong> for the faculty badminton squad.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-bold text-ink">Sponsorship &amp; Food Bureau Crew (<em>MassRec 2026</em>) &amp; Student Facilitator (<em>MassCommight</em>)</h3>
+              <span class="text-xs font-medium text-slateMuted">2025 – 2026 (Sem 3 – Sem 4)</span>
+            </div>
+            <ul class="mt-1 list-disc list-outside ml-5 space-y-1">
+              <li>
+                Managed sponsor outreach, vendor coordination, and food logistics (<em>Biro Tajaan dan Makanan</em>) for <em>MassRec 2026</em> (Sem 3, 2025), and mentored incoming Faculty of Communication and Media Studies students during <em>MassCommight</em> orientation (Sem 4, 2026).
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08. HONORS, AWARDS & LEADERSHIP FORUMS -->
+      <section id="honors" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Honors, Awards &amp; Leadership Forums
+        </h2>
+        <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm text-charcoal">
+          <li>
+            <strong>Dean’s List Award (<em>Anugerah Dekan</em>)</strong> — Universiti Teknologi MARA (UiTM) (Semesters 1, 2, and 3)
+          </li>
+          <li>
+            <strong>Grade A (4.00)</strong> — Quantitative Communication Research Proposal, Communication Research (COM569) (2026)
+          </li>
+          <li>
+            <strong>Top 25 Winners</strong> — <em>The StarROAR Junior Reporter Contest</em> (Star Media Group &amp; UiTM, 2025)
+          </li>
+          <li>
+            <strong>Best Group Winner</strong> — <em>Commecon Team Building Programme</em>, UiTM Melaka Kampus Alor Gajah (2025, Semester 2)
+          </li>
+          <li>
+            <strong>Best Female Participant</strong> — <em>Modul Kepimpinan Survival Bangsa</em> (2024, Semester 1)
+          </li>
+          <li>
+            <strong>Participant</strong> — <em>Youth Nusantara Forum</em> (2025, Semester 2)
+          </li>
+        </ul>
+      </section>
+
+      <!-- 09. CORE SKILLS & LANGUAGES -->
+      <section id="skills" class="mt-7">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-ink border-b border-ink pb-1 mb-3">
+          Core Skills &amp; Languages
+        </h2>
+        <dl class="grid grid-cols-1 sm:grid-cols-12 gap-y-2 text-sm text-charcoal">
+          <dt class="sm:col-span-3 font-bold text-ink">Editorial &amp; Broadcast:</dt>
+          <dd class="sm:col-span-9">News &amp; Feature Writing, Investigative &amp; Data Reporting, Live Broadcast Anchoring, Teleprompter Delivery, Mobile Journalism (MoJo), On-Camera Interviewing, E-Zine &amp; Newspaper Production</dd>
+
+          <dt class="sm:col-span-3 font-bold text-ink">Design, Web &amp; Digital:</dt>
+          <dd class="sm:col-span-9">Canva, Editorial Magazine Layout Design, Outdoor Billboard &amp; Poster Design, Google Sites Web Design, Multi-Campaign Social Media Content Creation</dd>
+
+          <dt class="sm:col-span-3 font-bold text-ink">Research &amp; Analytics:</dt>
+          <dd class="sm:col-span-9">Quantitative Survey Design (Google Forms), SPSS Statistical Analysis (Normality, Reliability, Pearson Correlation, Linear Regression), Academic Research Writing</dd>
+
+          <dt class="sm:col-span-3 font-bold text-ink">Events &amp; Leadership:</dt>
+          <dd class="sm:col-span-9">Floor Management, Stage Emceeing, Academic Debating, VIP &amp; Artist Liaison, Sponsorship &amp; F&amp;B Logistics, Sports Team Management</dd>
+
+          <dt class="sm:col-span-3 font-bold text-ink">Languages:</dt>
+          <dd class="sm:col-span-9">Bahasa Melayu (Native), English (Proficient)</dd>
+        </dl>
+      </section>
+
+    </article>
+  </main>
+
+  <script>
+    let toastTimeout;
+    function copyValue(text, message) {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      temp.style.position = 'fixed';
+      temp.style.opacity = '0';
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+      }
+      document.body.removeChild(temp);
+
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2400);
+    }
+  </script>
+</body>
+</html>
+```
